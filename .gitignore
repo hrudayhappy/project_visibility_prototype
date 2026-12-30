@@ -1,0 +1,16 @@
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+.vercel/
+test-results/
+playwright-report/
+# Real mark sheets must never reach the repository.
+*.xlsx
+*.xls
+*.csv
+*.pdf
+*.backup
