@@ -1,1 +1,3 @@
-export default function Page() { return <main>The prototype is on its way.</main>; }
+import { Demo } from '@/components/demo';
+
+export default function Page() { return <Demo />; }
